@@ -1,0 +1,9 @@
+# Repo archetype declaration. Read by automation/repo-audit/.
+# Declared, not detected: the repo says what it is, the audit never guesses.
+#
+# Verified before declaring: src/ and tests/ exist, no loose *.py at the root.
+# Same shape as cloud-data-integration-patterns.
+archetype: python-service
+ecosystem: python
+
+exceptions: []
